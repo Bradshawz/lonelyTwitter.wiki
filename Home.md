@@ -1,5 +1,3 @@
-Welcome to the lonelyTwitter wiki!
-
 ## 3rd Party Code
 
 JEST is used to integrate our application with ElasticSearch.
